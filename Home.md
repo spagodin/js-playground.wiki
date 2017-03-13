@@ -5,7 +5,7 @@ Here I will document the things I've learned as an additional way to facilitate 
 A few topics that I've worked on so far include:
 
 * **[[Variables|Variables-Notes]]**
- * **Using** `const` and `let` (versus `var`)
+ * Using `const` and `let` (versus `var`)
 * **[[Conditional Statements|Conditional-Statement-Notes]]**
 * **[[Functions|Function-Notes]]**
   * Arrow syntax
