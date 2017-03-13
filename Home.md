@@ -9,7 +9,7 @@ A few topics that I've worked on so far include:
 * **Conditional Statements**
 * **Functions**
   * Arrow syntax
-* **Loops**
+* **[[Loops|Loop-Notes]]**
  * Do
  * Do-while
  * For
