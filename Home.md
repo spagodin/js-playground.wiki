@@ -14,7 +14,7 @@ A few topics that I've worked on so far include:
  * Do-while
  * For
  * For-in
-* **Arrays**
+* **Arrays** [[Arrays|Array-Notes]]
 * **Objects**
 * **DRY Programming**
  
