@@ -4,10 +4,10 @@ Here I will document the things I've learned as an additional way to facilitate 
 
 A few topics that I've worked on so far include:
 
-* **Variables**
+* **[[Variables|Variables-Notes]]**
  * **Using** `const` and `let` (versus `var`)
-* **Conditional Statements**
-* **Functions**
+* **[[Conditional Statements|Conditional-Statement-Notes]]**
+* **[[Functions|Function-Notes]]**
   * Arrow syntax
 * **[[Loops|Loop-Notes]]**
  * Do
@@ -15,8 +15,8 @@ A few topics that I've worked on so far include:
  * For
  * For-in
 * **[[Arrays|Array-Notes]]** 
-* **Objects**
-* **DRY Programming**
+* **[[Objects|Object-Notes]]**
+* **[[DRY Programming|DRY-Programming-Notes]]**
  
 
 
