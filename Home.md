@@ -16,6 +16,8 @@ A few topics that I've worked on so far include:
  * For-in
 * **[[Arrays|Array-Notes]]** 
 * **[[Objects|Object-Notes]]**
+* **[[Template Literals|Template-Literals-Notes]]**
+* **[[DOM|DOM-Notes]]**
 * **[[DRY Programming|DRY-Programming-Notes]]**
  
 
